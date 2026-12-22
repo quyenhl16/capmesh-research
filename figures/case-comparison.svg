@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 450" width="1080" height="450" role="img" aria-labelledby="title desc"><title id="title">The missing packets change sides</title><desc id="desc">Slow subscriber B missed 26,776 packets. In a different trial the application missed 4,978.</desc><g font-family="Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="1080" height="450" rx="14" fill="#f8fafc"/>
+<text x="32" y="36" text-anchor="start" font-size="16" font-weight="700" fill="#006e65">CAPMESH    /    0.3.3</text>
+<text x="1048" y="36" text-anchor="end" font-size="16" font-weight="600" fill="#496279">FIG.  04</text>
+<text x="32" y="82" text-anchor="start" font-size="32" font-weight="700" fill="#102739">The missing packets change sides</text>
+<rect x="32" y="106" width="500" height="284" rx="10" fill="#edf3f7"/>
+<text x="54" y="147" text-anchor="start" font-size="24" font-weight="700" fill="#102739">B1   /   Slow subscriber B</text>
+<text x="54" y="190" text-anchor="start" font-size="19" font-weight="500" fill="#496279">App read</text>
+<text x="508" y="190" text-anchor="end" font-size="20" font-weight="700" fill="#102739">30,000 / 30,000</text>
+<rect x="54" y="204" width="454" height="17" rx="4" fill="#f4c9ad"/>
+<rect x="54" y="204" width="454.0" height="17" rx="4" fill="#006e65"/>
+<text x="54" y="268" text-anchor="start" font-size="19" font-weight="500" fill="#496279">Subscriber saw</text>
+<text x="508" y="268" text-anchor="end" font-size="20" font-weight="700" fill="#102739">3,224 / 30,000</text>
+<rect x="54" y="282" width="454" height="17" rx="4" fill="#f4c9ad"/>
+<rect x="54" y="282" width="48.79" height="17" rx="4" fill="#006e65"/>
+<text x="54" y="353" text-anchor="start" font-size="22" font-weight="700" fill="#a64716">26,776 queue drops</text>
+<rect x="548" y="106" width="500" height="284" rx="10" fill="#edf3f7"/>
+<text x="570" y="147" text-anchor="start" font-size="24" font-weight="700" fill="#102739">C   /   Slow receiver</text>
+<text x="570" y="190" text-anchor="start" font-size="19" font-weight="500" fill="#496279">App read</text>
+<text x="1024" y="190" text-anchor="end" font-size="20" font-weight="700" fill="#102739">5,022 / 10,000</text>
+<rect x="570" y="204" width="454" height="17" rx="4" fill="#f4c9ad"/>
+<rect x="570" y="204" width="227.999" height="17" rx="4" fill="#006e65"/>
+<text x="570" y="268" text-anchor="start" font-size="19" font-weight="500" fill="#496279">Subscriber saw</text>
+<text x="1024" y="268" text-anchor="end" font-size="20" font-weight="700" fill="#102739">10,000 / 10,000</text>
+<rect x="570" y="282" width="454" height="17" rx="4" fill="#f4c9ad"/>
+<rect x="570" y="282" width="454.0" height="17" rx="4" fill="#006e65"/>
+<text x="570" y="353" text-anchor="start" font-size="22" font-weight="700" fill="#a64716">4,978 socket drops</text>
+<text x="32" y="428" text-anchor="start" font-size="17" font-weight="500" fill="#496279">Teal = observed share of sent IDs. Peach = missing share. Each panel uses its own sent count.</text>
+</g></svg>

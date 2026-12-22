@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 444" width="1080" height="444" role="img" aria-labelledby="title desc"><title id="title">From worker nodes to a shared capture</title><desc id="desc">Conceptual layout with agents sending packet copies to a central server and separate subscriber queues.</desc><g font-family="Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="1080" height="444" rx="14" fill="#f8fafc"/>
+<text x="32" y="36" text-anchor="start" font-size="16" font-weight="700" fill="#006e65">CAPMESH</text>
+<text x="1048" y="36" text-anchor="end" font-size="16" font-weight="600" fill="#496279">FIG.  01</text>
+<text x="32" y="82" text-anchor="start" font-size="32" font-weight="700" fill="#102739">From worker nodes to a shared capture</text>
+<defs><marker id="tip" refX="8" refY="5" markerWidth="6" markerHeight="6" viewBox="0 0 10 10" orient="auto"><path fill="#588395" d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect x="32" y="121" width="360" height="114" rx="10" fill="#edf3f7"/>
+<text x="50" y="150" text-anchor="start" font-size="16" font-weight="700" fill="#496279">WORKER A</text>
+<rect x="50" y="163" width="130" height="56" rx="10" fill="#102739"/>
+<text x="115.0" y="198" text-anchor="middle" font-size="20" font-weight="600" fill="white">Workload</text>
+<rect x="246" y="163" width="128" height="56" rx="10" fill="#006e65"/>
+<text x="310.0" y="198" text-anchor="middle" font-size="20" font-weight="600" fill="white">Agent</text>
+<path d="M180 191h62" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<path d="M374 191H422V246H477" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<path d="M635 246H706V191H767" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<rect x="770" y="163" width="111" height="56" rx="10" fill="#365bb0"/>
+<text x="825.5" y="198" text-anchor="middle" font-size="20" font-weight="600" fill="white">Queue 1</text>
+<path d="M881 191h30" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<rect x="914" y="163" width="134" height="56" rx="10" fill="#102739"/>
+<text x="981.0" y="198" text-anchor="middle" font-size="20" font-weight="600" fill="white">Subscriber A</text>
+<rect x="32" y="261" width="360" height="114" rx="10" fill="#edf3f7"/>
+<text x="50" y="290" text-anchor="start" font-size="16" font-weight="700" fill="#496279">WORKER B</text>
+<rect x="50" y="303" width="130" height="56" rx="10" fill="#102739"/>
+<text x="115.0" y="338" text-anchor="middle" font-size="20" font-weight="600" fill="white">Workload</text>
+<rect x="246" y="303" width="128" height="56" rx="10" fill="#006e65"/>
+<text x="310.0" y="338" text-anchor="middle" font-size="20" font-weight="600" fill="white">Agent</text>
+<path d="M180 331h62" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<path d="M374 331H422V246H477" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<path d="M635 246H706V331H767" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<rect x="770" y="303" width="111" height="56" rx="10" fill="#365bb0"/>
+<text x="825.5" y="338" text-anchor="middle" font-size="20" font-weight="600" fill="white">Queue 2</text>
+<path d="M881 331h30" stroke="#588395" stroke-width="3" fill="none" marker-end="url(#tip)"/>
+<rect x="914" y="303" width="134" height="56" rx="10" fill="#102739"/>
+<text x="981.0" y="338" text-anchor="middle" font-size="20" font-weight="600" fill="white">Subscriber B</text>
+<text x="558" y="187" text-anchor="middle" font-size="18" font-weight="600" fill="#496279">gRPC</text>
+<rect x="480" y="218" width="155" height="56" rx="10" fill="#102739"/>
+<text x="557.5" y="253" text-anchor="middle" font-size="20" font-weight="600" fill="white">Server</text>
+<text x="558" y="305" text-anchor="middle" font-size="18" font-weight="600" fill="#496279">Fan-out</text>
+<text x="32" y="422" text-anchor="start" font-size="17" font-weight="500" fill="#496279">Illustrative deployment. The experiments below used one capture agent on the receiver’s worker.</text>
+</g></svg>

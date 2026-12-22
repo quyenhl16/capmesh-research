@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 550" width="1080" height="550" role="img" aria-labelledby="title desc"><title id="title">CapMesh pipelines: agent CPU and measured capture rate</title><desc id="desc">Median CPU seconds and captured packets per second for two backends at three offered rates.</desc><g font-family="Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="1080" height="550" rx="14" fill="#f8fafc"/>
+<text x="32" y="36" text-anchor="start" font-size="16" font-weight="700" fill="#006e65">CAPMESH    /    0.3.3</text>
+<text x="1048" y="36" text-anchor="end" font-size="16" font-weight="600" fill="#496279">FIG.  05</text>
+<text x="32" y="82" text-anchor="start" font-size="32" font-weight="700" fill="#102739">CapMesh pipelines: agent CPU and measured capture rate</text>
+<text x="32" y="134" text-anchor="start" font-size="18" font-weight="650" fill="#496279">Offered</text>
+<text x="164" y="134" text-anchor="start" font-size="18" font-weight="650" fill="#496279">Backend</text>
+<text x="355" y="134" text-anchor="start" font-size="18" font-weight="650" fill="#496279">CPU seconds per run</text>
+<text x="1036" y="134" text-anchor="end" font-size="18" font-weight="650" fill="#496279">Captured pps</text>
+<text x="32" y="182" text-anchor="start" font-size="21" font-weight="700" fill="#102739">50,000</text>
+<text x="164" y="182" text-anchor="start" font-size="19" font-weight="700" fill="#006e65">AF_PACKET</text>
+<rect x="355" y="161" width="126.56" height="27" rx="4" fill="#006e65"/>
+<text x="494.56" y="182" text-anchor="start" font-size="19" font-weight="650" fill="#102739">4.27 s</text>
+<text x="1036" y="182" text-anchor="end" font-size="21" font-weight="700" fill="#102739">49,996</text>
+<text x="164" y="226" text-anchor="start" font-size="19" font-weight="700" fill="#365bb0">dumpcap</text>
+<rect x="355" y="205" width="284.84" height="27" rx="4" fill="#365bb0"/>
+<text x="652.8399999999999" y="226" text-anchor="start" font-size="19" font-weight="650" fill="#102739">9.61 s</text>
+<text x="1036" y="226" text-anchor="end" font-size="21" font-weight="700" fill="#102739">49,996</text>
+<text x="32" y="294" text-anchor="start" font-size="21" font-weight="700" fill="#102739">70,000</text>
+<text x="164" y="294" text-anchor="start" font-size="19" font-weight="700" fill="#006e65">AF_PACKET</text>
+<rect x="355" y="273" width="161.49" height="27" rx="4" fill="#006e65"/>
+<text x="529.49" y="294" text-anchor="start" font-size="19" font-weight="650" fill="#102739">5.45 s</text>
+<text x="1036" y="294" text-anchor="end" font-size="21" font-weight="700" fill="#102739">69,994</text>
+<text x="164" y="338" text-anchor="start" font-size="19" font-weight="700" fill="#365bb0">dumpcap</text>
+<rect x="355" y="317" width="400.13" height="27" rx="4" fill="#365bb0"/>
+<text x="768.13" y="338" text-anchor="start" font-size="19" font-weight="650" fill="#102739">13.50 s</text>
+<text x="1036" y="338" text-anchor="end" font-size="21" font-weight="700" fill="#102739">69,992</text>
+<text x="32" y="406" text-anchor="start" font-size="21" font-weight="700" fill="#102739">100,000</text>
+<text x="164" y="406" text-anchor="start" font-size="19" font-weight="700" fill="#006e65">AF_PACKET</text>
+<rect x="355" y="385" width="207.86" height="27" rx="4" fill="#006e65"/>
+<text x="575.86" y="406" text-anchor="start" font-size="19" font-weight="650" fill="#102739">7.01 s</text>
+<text x="1036" y="406" text-anchor="end" font-size="21" font-weight="700" fill="#102739">99,991</text>
+<text x="164" y="450" text-anchor="start" font-size="19" font-weight="700" fill="#365bb0">dumpcap</text>
+<text x="355" y="450" text-anchor="start" font-size="18" font-weight="500" fill="#496279">No dumpcap trial at this rate</text>
+<text x="32" y="528" text-anchor="start" font-size="17" font-weight="500" fill="#496279">Median of three runs per row. Offered load lasts 15 s. Captured pps measures one stream, not a capacity limit.</text>
+</g></svg>

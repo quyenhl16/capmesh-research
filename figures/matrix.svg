@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 453" width="1080" height="453" role="img" aria-labelledby="title desc"><title id="title">Did both observers see the same ID?</title><desc id="desc">Compare each unique sent ID against the receiver and one subscriber.</desc><g font-family="Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="1080" height="453" rx="14" fill="#f8fafc"/>
+<text x="32" y="36" text-anchor="start" font-size="16" font-weight="700" fill="#006e65">CAPMESH    /    0.3.3</text>
+<text x="1048" y="36" text-anchor="end" font-size="16" font-weight="600" fill="#496279">FIG.  03</text>
+<text x="32" y="82" text-anchor="start" font-size="32" font-weight="700" fill="#102739">Did both observers see the same ID?</text>
+<text x="244" y="129" text-anchor="start" font-size="20" font-weight="700" fill="#102739">Subscriber saw it</text>
+<text x="653" y="129" text-anchor="start" font-size="20" font-weight="700" fill="#102739">Subscriber missed it</text>
+<text x="32" y="204" text-anchor="start" font-size="21" font-weight="650" fill="#102739">App read it</text>
+<text x="32" y="326" text-anchor="start" font-size="21" font-weight="650" fill="#102739">App missed it</text>
+<rect x="236" y="146" width="397" height="110" rx="10" fill="#dcf3ed"/>
+<text x="254" y="187" text-anchor="start" font-size="24" font-weight="700" fill="#006e65">Both</text>
+<text x="254" y="224" text-anchor="start" font-size="19" font-weight="500" fill="#102739">The observations agree.</text>
+<rect x="645" y="146" width="397" height="110" rx="10" fill="#ffecde"/>
+<text x="663" y="187" text-anchor="start" font-size="24" font-weight="700" fill="#a64716">ReceiverOnly</text>
+<text x="663" y="224" text-anchor="start" font-size="19" font-weight="500" fill="#102739">Check the capture and delivery path.</text>
+<rect x="236" y="268" width="397" height="110" rx="10" fill="#ffecde"/>
+<text x="254" y="309" text-anchor="start" font-size="24" font-weight="700" fill="#a64716">SubscriberOnly</text>
+<text x="254" y="346" text-anchor="start" font-size="19" font-weight="500" fill="#102739">Check the receive path.</text>
+<rect x="645" y="268" width="397" height="110" rx="10" fill="#edf3f7"/>
+<text x="663" y="309" text-anchor="start" font-size="24" font-weight="700" fill="#496279">Neither</text>
+<text x="663" y="346" text-anchor="start" font-size="19" font-weight="500" fill="#102739">Location unresolved.</text>
+<text x="32" y="431" text-anchor="start" font-size="17" font-weight="500" fill="#496279">Count each ID once per subscriber. Without the sent set, the number missed by both sides is unknown.</text>
+</g></svg>

@@ -1,0 +1,15 @@
+run_id,source,subscriber_index,sent,both,receiver_only,subscriber_only,neither,run_socket_drops,run_server_queue_drops,benchmark_verdict,verdict_reason,attribution,requested_buffer_bytes,receiver_buffer_bytes,run_rcvbuf_errors,rate_pps,duration_s,receiver_tick_ms,subscriber_delay_ms
+5808869e,live,0,10000,10000,0,0,0,0,0,PASS,none,none,32768,65536,0,1000,10,0,0
+171d107c,live,0,10000,5022,0,4978,0,4978,0,FAIL,receiver_missing,receiver_socket,32768,65536,4978,1000,10,2,0
+831b7305,live,0,30000,30000,0,0,0,0,0,PASS,none,none,4194304,425984,0,1000,30,0,0
+831b7305,live,1,30000,30000,0,0,0,0,0,PASS,none,none,4194304,425984,0,1000,30,0,0
+beb07622,live,0,30000,30000,0,0,0,0,26776,FAIL,subscriber_missing,subscriber_queue,4194304,425984,0,1000,30,0,1000
+beb07622,live,1,30000,3224,26776,0,0,0,26776,FAIL,subscriber_missing,subscriber_queue,4194304,425984,0,1000,30,0,1000
+837893dc,recording,0,10000,10000,0,0,0,0,0,PASS,none,none,4194304,425984,0,1000,10,0,0
+21f0c6a2,recording,0,10000,5024,0,4976,0,4976,0,FAIL,receiver_missing,receiver_socket,32768,65536,4976,1000,10,2,0
+92f389d1,recording,0,30000,30000,0,0,0,0,26752,FAIL,subscriber_missing,subscriber_queue,4194304,425984,0,1000,30,0,1000
+92f389d1,recording,1,30000,3248,26752,0,0,0,26752,FAIL,subscriber_missing,subscriber_queue,4194304,425984,0,1000,30,0,1000
+2aef4d6d,host,,10000,10000,0,0,0,0,,PASS,none,none,4194304,425984,0,1000,10,0,0
+b4799e95,host,,10000,5024,0,4976,0,4976,,FAIL,receiver_missing,receiver_socket,32768,65536,4976,1000,10,2,0
+d02173c8,host,,10000,5025,0,4975,0,4975,,FAIL,receiver_missing,receiver_socket,32768,65536,4975,1000,10,2,0
+308acfeb,pod,,5000,5000,0,0,0,0,,PASS,none,none,4194304,425984,0,1000,5,0,0

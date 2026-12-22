@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 415" role="img" aria-labelledby="title desc">
+<title id="title">Agent CPU use at three packet rates</title>
+<desc id="desc">At 70, 85 and 90 thousand packets per second, AF_PACKET used fewer cores in all 18 paired comparisons. Savings are medians of paired reductions.</desc>
+<rect width="940" height="415" rx="15" fill="#f5f8fc"/>
+<g font-family="Arial, sans-serif" fill="#142c48" font-size="17">
+<text x="30" y="42" font-size="26" font-weight="bold">Agent CPU during transmission</text>
+<text x="30" y="73">Median cores per container  ·  Six matched blocks per rate</text>
+<rect x="620" y="30" width="16" height="16" fill="#087a71"/><text x="645" y="45">AF_PACKET</text>
+<rect x="772" y="30" width="16" height="16" fill="#375896"/><text x="797" y="45">dumpcap</text>
+<text x="30" y="116" font-weight="bold">Target pps</text>
+<text x="815" y="116" text-anchor="middle" font-weight="bold">CPU saved</text>
+<path stroke="#d4dfeb" d="M151 126v230"/><text x="151" y="116" text-anchor="middle">0</text>
+<path stroke="#d4dfeb" d="M283 126v230"/><text x="283" y="116" text-anchor="middle">0.25</text>
+<path stroke="#d4dfeb" d="M415 126v230"/><text x="415" y="116" text-anchor="middle">0.5</text>
+<path stroke="#d4dfeb" d="M547 126v230"/><text x="547" y="116" text-anchor="middle">0.75</text>
+<path stroke="#d4dfeb" d="M679 126v230"/><text x="679" y="116" text-anchor="middle">1</text>
+<text x="30" y="167" font-size="21">70k</text><text x="815" y="167" text-anchor="middle" font-weight="bold" font-size="22" fill="#087a71">62.85%</text>
+<rect x="151" y="136" width="150.61" height="21" rx="3" fill="#087a71"/><text x="311.61" y="153">0.285</text>
+<rect x="151" y="162" width="401.44" height="21" rx="3" fill="#375896"/><text x="562.44" y="179">0.760</text>
+<text x="30" y="245" font-size="21">85k</text><text x="815" y="245" text-anchor="middle" font-weight="bold" font-size="22" fill="#087a71">63.70%</text>
+<rect x="151" y="214" width="171.49" height="21" rx="3" fill="#087a71"/><text x="332.49" y="231">0.325</text>
+<rect x="151" y="240" width="481.25" height="21" rx="3" fill="#375896"/><text x="642.25" y="257">0.911</text>
+<text x="30" y="323" font-size="21">90k</text><text x="815" y="323" text-anchor="middle" font-weight="bold" font-size="22" fill="#087a71">61.11%</text>
+<rect x="151" y="292" width="180.42" height="21" rx="3" fill="#087a71"/><text x="341.42" y="309">0.342</text>
+<rect x="151" y="318" width="482.43" height="21" rx="3" fill="#375896"/><text x="643.43" y="335">0.914</text>
+<text x="30" y="392" fill="#415872">CPU saved is the median of the six within-block reductions relative to dumpcap.</text></g></svg>

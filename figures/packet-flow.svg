@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="714" viewBox="0 0 1080 714" role="img" aria-labelledby="title desc">
+<title id="title">Three interfaces, one Pod, one capture session</title>
+<desc id="desc">The Calico and two Multus paths deliver packets to eth0, net1 and net2 of the same Pod. Blue dashed arrows show copies reaching the agent from worker-visible interfaces. The server distributes a session to two subscribers. Only the Calico path was measured.</desc>
+<defs>
+ <marker id="green" markerWidth="6" markerHeight="6" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path fill="#00766c" d="M0 0L10 5L0 10Z"/></marker>
+ <marker id="blue" markerWidth="6" markerHeight="6" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path fill="#365bb0" d="M0 0L10 5L0 10Z"/></marker>
+</defs>
+<rect width="1080" height="714" rx="16" fill="#f8fafc"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#102739">
+ <g font-weight="700">
+  <text x="32" y="35" font-size="16" fill="#006e65">CAPMESH  /  PACKET FLOW</text>
+  <text x="1048" y="35" text-anchor="end" font-size="16" fill="#496279">FIG. 02</text>
+  <text x="32" y="79" font-size="32">Three interfaces, one Pod, one capture session</text>
+ </g>
+ <rect x="30" y="106" width="1020" height="349" rx="18" fill="#edf2f8" stroke="#c8d6e4"/>
+ <rect x="600" y="128" width="428" height="307" rx="14" fill="#e1f4ef" stroke="#88c7bb"/>
+ <g font-size="16" font-weight="700">
+  <text x="54" y="147" fill="#496279">WORKER NODE</text>
+  <text x="315" y="170" fill="#496279">CAPTURE POINTS</text>
+  <text x="624" y="162" fill="#006e65">ONE POD  /  4G OR 5G NETWORK FUNCTION</text>
+ </g>
+ <g fill="white" stroke="#bdcddd">
+  <rect x="314" y="188" width="210" height="62" rx="9"/>
+  <rect x="314" y="269" width="210" height="62" rx="9"/>
+  <rect x="314" y="350" width="210" height="62" rx="9"/>
+ </g>
+ <g text-anchor="middle" font-weight="600" font-size="19">
+  <text x="419" y="213">Calico veth</text>
+  <text x="419" y="294">Multus · control</text>
+  <text x="419" y="375">Multus · data</text>
+  <g fill="#496279" font-size="16" font-weight="400">
+   <text x="419" y="235">Default network</text>
+   <text x="419" y="316">Worker interface ens1</text>
+   <text x="419" y="397">Worker interface ens2</text>
+  </g>
+ </g>
+ <g fill="none" stroke="#00766c" stroke-width="3" marker-end="url(#green)">
+  <path d="M524 219H621"/><path d="M524 300H621"/><path d="M524 381H621"/>
+  <path d="M723 219H791"/><path d="M723 300H791"/><path d="M723 381H791"/>
+ </g>
+ <g fill="#00766c">
+  <rect x="624" y="193" width="99" height="52" rx="8"/>
+  <rect x="624" y="274" width="99" height="52" rx="8"/>
+  <rect x="624" y="355" width="99" height="52" rx="8"/>
+ </g>
+ <rect x="794" y="188" width="211" height="224" rx="12" fill="white" stroke="#88c7bb"/>
+ <g text-anchor="middle" font-size="21" font-weight="600">
+  <g fill="white">
+   <text x="673" y="226">eth0</text><text x="673" y="307">net1</text><text x="673" y="388">net2</text>
+  </g>
+  <text x="900" y="285">Application</text>
+  <text x="900" y="315" font-size="18" font-weight="400">Receives traffic</text>
+  <text x="900" y="339" font-size="18" font-weight="400">via Pod sockets</text>
+ </g>
+ <g fill="none" stroke="#365bb0" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#blue)">
+  <path d="M314 219H240"/><path d="M314 300H240"/><path d="M314 381H240"/>
+ </g>
+ <rect x="54" y="188" width="183" height="224" rx="12" fill="#365bb0"/>
+ <g fill="white" text-anchor="middle">
+  <text x="145" y="274" font-size="22" font-weight="600">CapMesh</text>
+  <text x="145" y="301" font-size="22" font-weight="600">Agent</text>
+  <text x="145" y="341" font-size="17">Packet copies</text>
+ </g>
+ <g fill="none" stroke="#365bb0" stroke-width="3" marker-end="url(#blue)">
+  <path d="M145 412V518"/>
+  <path d="M237 556H300V515H356"/>
+  <path d="M300 556V597H356"/>
+  <path d="M505 515H562"/><path d="M505 597H562"/>
+ </g>
+ <circle cx="300" cy="556" r="5" fill="#365bb0"/>
+ <text x="160" y="489" font-size="17" fill="#365bb0" font-weight="600">One session</text>
+ <rect x="54" y="521" width="183" height="70" rx="10" fill="#102739"/>
+ <rect x="359" y="488" width="146" height="54" rx="9" fill="#365bb0"/>
+ <rect x="359" y="570" width="146" height="54" rx="9" fill="#365bb0"/>
+ <rect x="565" y="488" width="164" height="54" rx="9" fill="#102739"/>
+ <rect x="565" y="570" width="164" height="54" rx="9" fill="#102739"/>
+ <g text-anchor="middle" fill="white" font-size="19" font-weight="600">
+  <text x="145" y="563">CapMesh Server</text>
+  <text x="432" y="522">Queue A</text><text x="432" y="604">Queue B</text>
+  <text x="647" y="522">Subscriber A</text><text x="647" y="604">Subscriber B</text>
+ </g>
+ <g fill="none" stroke-width="3">
+  <path d="M765 514H814" stroke="#00766c" marker-end="url(#green)"/>
+  <path d="M765 552H814" stroke="#365bb0" stroke-dasharray="7 5" marker-end="url(#blue)"/>
+ </g>
+ <g font-size="18" font-weight="600">
+  <text x="828" y="520" fill="#006e65">Traffic to the Pod</text>
+  <text x="828" y="558" fill="#365bb0">Copy to the agent</text>
+ </g>
+ <text x="765" y="594" font-size="17">Each client gets one PCAPNG</text>
+ <text x="765" y="617" font-size="17">stream with distinct interface IDs.</text>
+ <path d="M32 646H1048" stroke="#cbd7e3"/>
+ <text x="32" y="674" font-size="18" font-weight="600">The Multus paths illustrate a possible deployment. The experiments captured only at the Calico veth.</text>
+ <text x="32" y="699" font-size="17" fill="#496279">Case B1 exposed drops at Queue B. Case C used one subscriber and exposed drops at the receiver socket.</text>
+</g></svg>

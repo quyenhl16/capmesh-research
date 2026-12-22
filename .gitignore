@@ -32,3 +32,10 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Local Python checks
+__pycache__/
+*.py[cod]
+.venv/
+/results/check.py
+/results/test_check.py

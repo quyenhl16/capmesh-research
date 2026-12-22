@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 370" role="img" aria-labelledby="title desc"><title id="title">Agent CPU with equal 64 MiB rings</title><desc id="desc">AF_PACKET used less CPU in 12 of 12 pairs.</desc><rect width="940" height="370" rx="16" fill="#f5f8fc"/><g font-family="Arial, sans-serif" fill="#142c48" font-size="18">
+<text x="30" y="43" font-size="26" font-weight="700">Agent CPU with equal 64 MiB rings</text>
+<text x="30" y="74" font-size="18" font-weight="400">Median container cores during transmission, including child processes</text>
+<text x="30" y="147" font-size="19" font-weight="700">85k pps</text>
+<text x="156" y="129" font-size="17" font-weight="400">AF_PACKET</text>
+<rect x="280" y="110" width="540" height="26" fill="#dee6f0"/><rect x="280" y="110" width="168.525" height="26" fill="#087a71"/>
+<text x="838" y="129" font-size="18" font-weight="700">0.337</text>
+<text x="156" y="171" font-size="17" font-weight="400">dumpcap</text>
+<rect x="280" y="152" width="540" height="26" fill="#dee6f0"/><rect x="280" y="152" width="499.700" height="26" fill="#375896"/>
+<text x="838" y="171" font-size="18" font-weight="700">0.999</text>
+<text x="30" y="259" font-size="19" font-weight="700">90k pps</text>
+<text x="156" y="241" font-size="17" font-weight="400">AF_PACKET</text>
+<rect x="280" y="222" width="540" height="26" fill="#dee6f0"/><rect x="280" y="222" width="182.275" height="26" fill="#087a71"/>
+<text x="838" y="241" font-size="18" font-weight="700">0.365</text>
+<text x="156" y="283" font-size="17" font-weight="400">dumpcap</text>
+<rect x="280" y="264" width="540" height="26" fill="#dee6f0"/><rect x="280" y="264" width="524.200" height="26" fill="#375896"/>
+<text x="838" y="283" font-size="18" font-weight="700">1.048</text>
+<text x="30" y="343" font-size="17" font-weight="400">Six pairs per rate  ·  512-byte UDP datagrams  ·  30-second send target  ·  All trials included</text>
+</g></svg>

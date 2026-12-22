@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 414" width="1080" height="414" role="img" aria-labelledby="title desc"><title id="title">CapMesh dumpcap pipeline: process and container CPU</title><desc id="desc">Go process, dumpcap child and container CPU measurements.</desc><g font-family="Segoe UI,Arial,sans-serif">
+<rect x="0" y="0" width="1080" height="414" rx="14" fill="#f8fafc"/>
+<text x="32" y="36" text-anchor="start" font-size="16" font-weight="700" fill="#006e65">CAPMESH    /    0.3.3</text>
+<text x="1048" y="36" text-anchor="end" font-size="16" font-weight="600" fill="#496279">FIG.  06</text>
+<text x="32" y="82" text-anchor="start" font-size="32" font-weight="700" fill="#102739">CapMesh dumpcap pipeline: process and container CPU</text>
+<text x="32" y="140" text-anchor="start" font-size="19" font-weight="700" fill="#496279">Offered pps</text>
+<text x="229" y="140" text-anchor="start" font-size="19" font-weight="700" fill="#006e65">Agent Go</text>
+<text x="448" y="140" text-anchor="start" font-size="19" font-weight="700" fill="#365bb0">Child</text>
+<text x="651" y="140" text-anchor="start" font-size="19" font-weight="700" fill="#102739">Container</text>
+<text x="1028" y="140" text-anchor="end" font-size="19" font-weight="700" fill="#496279">Child share</text>
+<rect x="32" y="158" width="1016" height="73" rx="10" fill="#edf3f7"/>
+<text x="50" y="204" text-anchor="start" font-size="24" font-weight="700" fill="#102739">50,000</text>
+<text x="229" y="204" text-anchor="start" font-size="24" font-weight="700" fill="#006e65">7.82 s</text>
+<text x="448" y="204" text-anchor="start" font-size="24" font-weight="700" fill="#365bb0">1.63 s</text>
+<text x="651" y="204" text-anchor="start" font-size="24" font-weight="700" fill="#102739">9.61 s</text>
+<text x="380" y="204" text-anchor="start" font-size="25" font-weight="500" fill="#496279">+</text>
+<text x="582" y="204" text-anchor="start" font-size="25" font-weight="500" fill="#496279">≈</text>
+<text x="1028" y="204" text-anchor="end" font-size="24" font-weight="700" fill="#365bb0">16.98%</text>
+<rect x="32" y="244" width="1016" height="73" rx="10" fill="#edf3f7"/>
+<text x="50" y="290" text-anchor="start" font-size="24" font-weight="700" fill="#102739">70,000</text>
+<text x="229" y="290" text-anchor="start" font-size="24" font-weight="700" fill="#006e65">11.17 s</text>
+<text x="448" y="290" text-anchor="start" font-size="24" font-weight="700" fill="#365bb0">2.25 s</text>
+<text x="651" y="290" text-anchor="start" font-size="24" font-weight="700" fill="#102739">13.50 s</text>
+<text x="380" y="290" text-anchor="start" font-size="25" font-weight="500" fill="#496279">+</text>
+<text x="582" y="290" text-anchor="start" font-size="25" font-weight="500" fill="#496279">≈</text>
+<text x="1028" y="290" text-anchor="end" font-size="24" font-weight="700" fill="#365bb0">16.69%</text>
+<text x="32" y="355" text-anchor="start" font-size="19" font-weight="500" fill="#102739">Each column shows a separate median. Check the accounting gap within each run.</text>
+<text x="32" y="392" text-anchor="start" font-size="17" font-weight="500" fill="#496279">The child share uses agent-container CPU as the denominator. Server CPU is measured separately.</text>
+</g></svg>
